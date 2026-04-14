@@ -24,8 +24,9 @@ export default function ResumeUpload() {
     setLoading(true);
 
     try {
+      const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
       const res = await axios.post(
-        'http://localhost:5000/api/resume/analyze',
+        `${apiUrl}/resume/analyze`,
         formData,
         {
           headers: { 'Content-Type': 'multipart/form-data' },

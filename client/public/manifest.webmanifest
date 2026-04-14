@@ -1,0 +1,16 @@
+{
+  "name": "Resume Analyzer",
+  "short_name": "Resume Analyzer",
+  "description": "AI-powered resume analysis tool",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#013A63",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

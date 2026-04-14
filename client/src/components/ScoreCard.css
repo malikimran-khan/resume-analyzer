@@ -1,0 +1,67 @@
+.score-card {
+  background: var(--color-surface);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 2rem;
+}
+
+.score-card h2 {
+  color: var(--color-text-primary);
+  font-size: 1.3rem;
+  margin: 0 0 1.5rem;
+  font-weight: 600;
+}
+
+.score-circle {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 2rem;
+}
+
+.score-circle .CircularProgressbar {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.score-status {
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.score-status.success {
+  border-left: 4px solid var(--color-success);
+}
+
+.score-status.warning {
+  border-left: 4px solid var(--color-warning);
+}
+
+.score-status.danger {
+  border-left: 4px solid var(--color-danger);
+}
+
+.status-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 0.5rem;
+}
+
+.status-text {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .score-card {
+    padding: 1.5rem;
+  }
+
+  .score-circle {
+    width: 140px;
+    height: 140px;
+  }
+}
